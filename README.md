@@ -187,4 +187,8 @@ kairos-ai-prototype/
 
 발표 관련 문의: [팀 내부]
 
+---
 
+## 🧪 Test Section
+
+This is a test change for demonstrating pull request workflow.
